@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gym Operations · Nexilo Fitmate 2.0</title>
+    <meta name="description" content="Gym and wellness operations management platform powered by Nexilo." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script>
+      try {
+        if (localStorage.getItem('nexilo-fitmate-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Toggle navigation menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          </button>
+
+          <a href="/dashboard.html" id="brand-home-link" class="brand-lockup" style="gap: 10px;">
+            <span class="brand-logo-box sm">
+              <img src="/assets/aistudio/nexilo-logo_7004142c.png" alt="Nexilo" referrerpolicy="no-referrer" />
+            </span>
+            <span class="brand-text" style="gap: 8px;">
+              <span class="brand-nexilo" style="font-size: 14px; letter-spacing: 0.1em;">NEXILO</span>
+              <span class="brand-divider" style="height: 14px;" aria-hidden="true"></span>
+              <span class="brand-fitmate" style="font-size: 14px;">FitMate</span>
+            </span>
+          </a>
+
+          <div class="branch-select-wrap" style="margin-left: 8px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+            <select id="header-branch-select" class="branch-select" aria-label="Switch branch"></select>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="search-wrap">
+            <span class="input-icon-left" style="left: 10px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </span>
+            <input id="global-search-input" type="search" class="search-input" placeholder="Search members, trainers..." />
+          </div>
+
+          <!-- Notifications -->
+          <div class="dropdown-anchor">
+            <button type="button" id="notifications-btn" class="icon-btn" aria-label="Notifications">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+            </button>
+            <div id="notifications-dropdown" class="dropdown-panel hidden" style="width: 280px; padding: 10px;"></div>
+          </div>
+
+          <!-- Top-Right User Avatar & Profile Menu -->
+          <div class="dropdown-anchor">
+            <button type="button" id="profile-menu-btn" class="user-pill-btn" aria-label="Account menu">
+              <span id="header-avatar-slot"></span>
+              <span id="header-user-name" style="max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"></span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+
+            <div id="profile-dropdown" class="dropdown-panel hidden">
+              <div style="padding: 10px; border-bottom: 1px solid var(--border-soft); display: flex; align-items: center; gap: 10px;">
+                <span id="dropdown-avatar-slot"></span>
+                <div style="min-width: 0; flex: 1;">
+                  <div id="dropdown-user-name" style="font-weight: 600; color: var(--text-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"></div>
+                  <div id="dropdown-user-email" style="font-size: 11px; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"></div>
+                  <div id="dropdown-branch-label" style="font-size: 10px; color: var(--accent); font-weight: 600;"></div>
+                </div>
+              </div>
+              <button type="button" id="menu-profile-btn" class="dropdown-item" style="margin-top: 4px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <span>Profile Management</span>
+              </button>
+              <button type="button" id="menu-admin-btn" class="dropdown-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+                <span>Administration & Theme</span>
+              </button>
+              <button type="button" id="menu-signout-btn" class="dropdown-item danger">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>
+                <span>Sign out</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="workspace-body">
+        <div id="sidebar-backdrop" class="sidebar-backdrop hidden"></div>
+
+        <!-- Collapsible Exact FitMate Sidebar -->
+        <aside id="app-sidebar" class="sidebar">
+          <div class="sidebar-scroll">
+            <div class="sidebar-top-row">
+              <button type="button" id="sidebar-collapse-btn" class="icon-btn desktop-only" style="width: 30px; height: 30px; margin-left: auto;" title="Collapse or expand menu">
+                <svg id="sidebar-collapse-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button type="button" id="mobile-close-btn" class="icon-btn mobile-only" style="width: 30px; height: 30px; margin-left: auto;" aria-label="Close menu">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+              </button>
+            </div>
+
+            <div id="sidebar-nav-tree"></div>
+          </div>
+
+          <div class="sidebar-footer">
+            <button type="button" id="sidebar-signout-btn" class="nav-btn" style="color: var(--danger);" title="Sign out">
+              <span class="nav-btn-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>
+                <span class="nav-label">Sign out</span>
+              </span>
+            </button>
+          </div>
+        </aside>
+
+        <!-- Dynamic Workspace Viewport -->
+        <main id="main-viewport" class="main-viewport"></main>
+      </div>
+    </div>
+
+    <!-- Action / Profile Modal -->
+    <div id="action-modal" class="modal-overlay hidden" role="dialog" aria-modal="true"></div>
+
+    <!-- Full-Width Drilldown Report Modal (Customers, Invoice Report, Profit & Loss, Trainer, Attendance) -->
+    <div id="drilldown-modal" class="modal-overlay hidden" role="dialog" aria-modal="true"></div>
+
+    <!-- Secondary Stacked Modal (Invoice Receipt, Transactions, Freezing, Invoice Return) -->
+    <div id="secondary-modal" class="modal-overlay hidden" role="dialog" aria-modal="true"></div>
+
+    <!-- Receipt Print Preview Modal -->
+    <div id="print-modal" class="modal-overlay hidden" role="dialog" aria-modal="true"></div>
+
+    <!-- Toast Notification -->
+    <div id="toast-box" class="toast hidden"></div>
+
+    <script defer src="/js/data.js"></script>
+    <script defer src="/js/dashboard.js"></script>
+  </body>
+</html>

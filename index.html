@@ -15,10 +15,269 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script>
+      try {
+        if (localStorage.getItem('nexilo-fitmate-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
   </head>
-  <body class="bg-[#F4F7FB] text-[#0F172A] dark:bg-[#07111E] dark:text-slate-100 antialiased selection:bg-[#00B4CC]/20 selection:text-[#041B33] dark:selection:text-white">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <div class="login-shell">
+      <!-- Left Architectural Brand & Product Showcase -->
+      <aside class="login-showcase nexilo-grid-bg">
+        <div class="showcase-glow" aria-hidden="true"></div>
+
+        <header class="showcase-header">
+          <div class="brand-lockup">
+            <div class="brand-logo-box">
+              <img src="/assets/aistudio/nexilo-logo_7004142c.png" alt="Nexilo logo" referrerpolicy="no-referrer" />
+            </div>
+            <div class="brand-text">
+              <span class="brand-nexilo">NEXILO</span>
+              <span class="brand-divider" aria-hidden="true"></span>
+              <span class="brand-fitmate">FitMate</span>
+            </div>
+          </div>
+          <span class="showcase-suite">Gym Operations Suite</span>
+        </header>
+
+        <div class="showcase-center">
+          <h2 class="showcase-title">
+            Precision control for modern <span>gym operations</span>.
+          </h2>
+          <p class="showcase-copy">
+            Unify member lifecycles, package renewals, trainer performance, and branch cash
+            reconciliation inside one high-clarity workspace.
+          </p>
+
+          <!-- Architectural Live Dashboard Preview Frame -->
+          <div class="preview-card">
+            <div class="preview-banner">
+              <img src="/assets/images/fitmate_gym_hero_bg_1797169021371.jpg" alt="" referrerpolicy="no-referrer" />
+              <div style="position: relative; z-index: 2;">
+                <div style="font-size: 11px; font-weight: 500; color: var(--text-muted);">
+                  FitMate Wellness Management
+                </div>
+                <div class="font-display" style="font-size: 16px; font-weight: 600; color: var(--text-primary);">
+                  Gym Operations Overview
+                </div>
+              </div>
+              <span style="position: relative; z-index: 2; font-family: var(--font-mono); font-size: 11px; font-weight: 500; color: var(--text-muted);">
+                01–31 Dec 2026
+              </span>
+            </div>
+
+            <div class="preview-metrics">
+              <div class="preview-metric">
+                <div class="preview-metric-label">Total Collection</div>
+                <div class="preview-metric-val tabular-nums">QAR 47,130</div>
+              </div>
+              <div class="preview-metric">
+                <div class="preview-metric-label">Active Customers</div>
+                <div class="preview-metric-val tabular-nums">876</div>
+              </div>
+              <div class="preview-metric">
+                <div class="preview-metric-label">Personal Training</div>
+                <div class="preview-metric-val tabular-nums" style="color: var(--accent);">QAR 14,900</div>
+              </div>
+            </div>
+
+            <div class="preview-chart-wrap">
+              <div style="display: flex; align-items: center; justify-content: space-between; font-size: 11px; margin-bottom: 10px;">
+                <span style="font-weight: 600; color: var(--text-primary);">Sales Performance</span>
+                <div style="display: flex; align-items: center; gap: 14px; color: var(--text-muted);">
+                  <span style="display: inline-flex; align-items: center; gap: 6px;">
+                    <span class="dot" style="background: var(--accent);"></span>
+                    New Sales
+                  </span>
+                  <span style="display: inline-flex; align-items: center; gap: 6px;">
+                    <span class="dot" style="background: #6366f1;"></span>
+                    Renewals
+                  </span>
+                </div>
+              </div>
+              <svg viewBox="0 0 360 76" style="width: 100%; height: 64px; overflow: visible;" aria-hidden="true">
+                <defs>
+                  <linearGradient id="loginArea" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18"></stop>
+                    <stop offset="100%" stop-color="#6366f1" stop-opacity="0"></stop>
+                  </linearGradient>
+                </defs>
+                <line x1="0" y1="20" x2="360" y2="20" stroke="currentColor" stroke-opacity="0.08"></line>
+                <line x1="0" y1="48" x2="360" y2="48" stroke="currentColor" stroke-opacity="0.08"></line>
+                <path d="M 4 56 C 60 54, 110 42, 165 36 C 225 30, 290 22, 356 8 L 356 72 L 4 72 Z" fill="url(#loginArea)"></path>
+                <path d="M 4 56 C 60 54, 110 42, 165 36 C 225 30, 290 22, 356 8" fill="none" stroke="#6366f1" stroke-width="2.2" stroke-linecap="round"></path>
+                <path d="M 4 68 C 70 66, 130 62, 195 58 C 255 54, 305 49, 356 42" fill="none" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <footer class="showcase-footer">
+          <span>© 2026 Nexilo Technologies · FitMate v2.0</span>
+          <span>www.nexiloapp.com</span>
+        </footer>
+      </aside>
+
+      <!-- Right Authentication Surface -->
+      <main class="login-main">
+        <div class="login-mobile-brand">
+          <div class="brand-lockup">
+            <div class="brand-logo-box sm">
+              <img src="/assets/aistudio/nexilo-logo_7004142c.png" alt="Nexilo" referrerpolicy="no-referrer" />
+            </div>
+            <span class="brand-nexilo" style="font-size: 16px;">NEXILO</span>
+            <span class="brand-fitmate" style="font-size: 14px;">FitMate</span>
+          </div>
+          <span style="font-size: 12px; color: var(--text-muted);">v2.0</span>
+        </div>
+
+        <div class="login-form-wrap">
+          <!-- Sign-in View -->
+          <section id="signin-view">
+            <h1 class="login-heading">Sign in to FitMate</h1>
+            <p class="login-subheading">Access your gym operations and billing workspace.</p>
+
+            <form id="signin-form" novalidate style="margin-top: 24px;">
+              <div>
+                <label for="login-email" class="field-label">Email or staff username</label>
+                <div class="input-icon-wrap">
+                  <span class="input-icon-left">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <input id="login-email" type="text" class="form-input with-left" value="admin@eaglefitness.com" autocomplete="username" placeholder="admin@eaglefitness.com" />
+                </div>
+              </div>
+
+              <div class="field-group">
+                <div class="field-label-row">
+                  <label for="login-password" class="field-label">Password</label>
+                  <button type="button" id="forgot-btn" class="btn-link">Forgot password?</button>
+                </div>
+                <div class="input-icon-wrap">
+                  <span class="input-icon-left">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  </span>
+                  <input id="login-password" type="password" class="form-input with-left with-right" autocomplete="current-password" placeholder="Enter your password" />
+                  <button type="button" id="toggle-pw-btn" class="input-icon-right" aria-label="Show password">
+                    <svg id="eye-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 14px; font-size: 12px;">
+                <label style="display: inline-flex; align-items: center; gap: 8px; color: var(--text-secondary); cursor: pointer;">
+                  <input id="remember-me" type="checkbox" checked style="accent-color: #0d9488; width: 15px; height: 15px;" />
+                  <span>Keep me signed in</span>
+                </label>
+                <button type="button" id="fill-demo-btn" class="btn-link">Fill sample login</button>
+              </div>
+
+              <div id="signin-error" class="alert-error hidden" role="alert">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 1px;"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+                <span id="signin-error-text"></span>
+              </div>
+
+              <button type="submit" id="signin-submit-btn" class="btn-primary" style="margin-top: 18px;">
+                <span>Sign in</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </form>
+
+            <div class="divider-row">
+              <span class="divider-line"></span>
+              <span>or continue with</span>
+              <span class="divider-line"></span>
+            </div>
+
+            <div class="sso-grid">
+              <button type="button" class="btn-sso" data-sso="Google">
+                <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.67-.22-2.46H12v4.65h6.45c-.28 1.5-1.12 2.77-2.39 3.62v3.01h3.87c2.26-2.08 3.59-5.15 3.59-8.82z"/>
+                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3.01c-1.07.72-2.44 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.96H1.28v3.11C3.25 21.29 7.31 24 12 24z"/>
+                  <path fill="#FBBC05" d="M5.28 14.27c-.24-.72-.38-1.49-.38-2.27s.14-1.55.38-2.27V6.62H1.28C.47 8.23 0 10.06 0 12s.47 3.77 1.28 5.38l4-3.11z"/>
+                  <path fill="#EA4335" d="M12 4.77c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0 7.31 0 3.25 2.71 1.28 6.62l4 3.11c.95-2.85 3.6-4.96 6.72-4.96z"/>
+                </svg>
+                <span>Google</span>
+              </button>
+              <button type="button" class="btn-sso" data-sso="Microsoft">
+                <svg width="15" height="15" viewBox="0 0 23 23" aria-hidden="true">
+                  <path fill="#f35325" d="M1 1h10v10H1z"/>
+                  <path fill="#81bc06" d="M12 1h10v10H12z"/>
+                  <path fill="#05a6f0" d="M1 12h10v10H1z"/>
+                  <path fill="#ffba08" d="M12 12h10v10H12z"/>
+                </svg>
+                <span>Microsoft</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Forgot Password View -->
+          <section id="forgot-view" class="hidden">
+            <button type="button" id="back-signin-btn" class="btn-link" style="display: inline-flex; align-items: center; gap: 6px; color: var(--text-muted); margin-bottom: 20px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+              <span>Back to sign in</span>
+            </button>
+
+            <h1 class="login-heading">Reset your password</h1>
+            <p class="login-subheading">Enter your work email and we will send recovery instructions.</p>
+
+            <form id="forgot-form" style="margin-top: 24px;">
+              <label for="reset-email" class="field-label">Staff email</label>
+              <input id="reset-email" type="email" class="form-input" value="admin@eaglefitness.com" />
+
+              <div id="forgot-error" class="alert-error hidden">
+                <span id="forgot-error-text"></span>
+              </div>
+
+              <div id="forgot-success" class="alert-success hidden">
+                <span>Reset instructions sent to <strong id="forgot-sent-email"></strong>.</span>
+              </div>
+
+              <button type="submit" class="btn-primary" style="margin-top: 16px;">Send reset link</button>
+            </form>
+          </section>
+        </div>
+
+        <footer class="login-footer">
+          <span>Powered by Nexilo</span>
+          <button type="button" id="open-support-btn" class="btn-link" style="color: var(--text-secondary); display: inline-flex; align-items: center; gap: 6px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+            <span>Contact support</span>
+          </button>
+        </footer>
+      </main>
+    </div>
+
+    <!-- Support Modal -->
+    <div id="support-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="support-modal-title">
+      <div class="modal-box">
+        <div class="modal-head">
+          <h3 id="support-modal-title" style="font-size: 15px; font-weight: 600;">Nexilo Support</h3>
+          <button type="button" id="close-support-btn" class="icon-btn" style="background: rgba(255,255,255,0.1); border-color: transparent; color: #fff;" aria-label="Close support dialog">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+        <div class="modal-body" style="font-size: 13px; color: var(--text-secondary);">
+          <p style="margin: 0 0 14px;">For staff account provisioning or password resets, contact your branch administrator or Nexilo Operations Support.</p>
+          <div style="border-radius: 12px; background: var(--bg-subtle); border: 1px solid var(--border); padding: 14px; display: flex; flex-direction: column; gap: 8px; font-size: 12px;">
+            <div style="display: flex; justify-content: space-between;">
+              <span style="color: var(--text-muted);">Portal</span>
+              <span style="font-weight: 600; color: var(--text-primary);">www.nexiloapp.com</span>
+            </div>
+            <div style="display: flex; justify-content: space-between;">
+              <span style="color: var(--text-muted);">Support Desk</span>
+              <span style="font-weight: 600; color: var(--text-primary);">support@nexiloapp.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script defer src="/js/data.js"></script>
+    <script defer src="/js/login.js"></script>
   </body>
 </html>
-
