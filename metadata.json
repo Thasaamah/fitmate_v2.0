@@ -1,0 +1,6 @@
+{
+  "name": "Nexilo — Fitmate 2.0",
+  "description": "Gym and wellness operations management platform powered by Nexilo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
