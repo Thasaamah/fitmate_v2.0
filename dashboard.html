@@ -138,13 +138,20 @@
     <!-- Secondary Stacked Modal (Invoice Receipt, Transactions, Freezing, Invoice Return) -->
     <div id="secondary-modal" class="modal-overlay hidden" role="dialog" aria-modal="true"></div>
 
+    <!-- Report Builder / Filter / Highlight Modal -->
+    <div id="report-builder-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" style="z-index: 82;"></div>
+
     <!-- Receipt Print Preview Modal -->
     <div id="print-modal" class="modal-overlay hidden" role="dialog" aria-modal="true"></div>
+
+    <!-- Floating Column Filter & Report Actions Popover Layer -->
+    <div id="report-popover-layer" class="report-popover-layer hidden"></div>
 
     <!-- Toast Notification -->
     <div id="toast-box" class="toast hidden"></div>
 
     <script defer src="/js/data.js"></script>
+    <script defer src="/js/report-engine.js"></script>
     <script defer src="/js/dashboard.js"></script>
   </body>
 </html>
